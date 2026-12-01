@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Regras do jogo, sem dependência de MonoGame/GraphicsDevice/áudio: testável sem abrir janela. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Garimpo.Core</RootNamespace>
+    <AssemblyName>Garimpo.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Garimpo.Core.Tests" />
+  </ItemGroup>
+
+</Project>

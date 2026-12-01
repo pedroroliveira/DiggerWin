@@ -1,0 +1,34 @@
+; Garimpo - arquivo de mapa (20 colunas × 11 linhas por camada)
+; Terreno:  #  terra          .  túnel (túneis vizinhos já nascem conectados)
+; Objetos:  .  nada           E  esmeralda (sempre em terra)
+;           $  saco de ouro   P  início do jogador (em túnel)
+;           M  entrada dos monstros, 1 a 4 (em túnel)
+;           C  cereja (opcional, em túnel; padrão = primeira entrada)
+; Linhas iniciadas por ; são comentários.
+nome: Escadaria
+
+[terreno]
+################....
+###############..###
+##############..####
+#############..#####
+############..######
+....#######..#######
+##########..########
+#########..#########
+########..##########
+#######..###########
+###..........#######
+
+[objetos]
+.EEE.....$.........M
+.EEE................
+.....EEE............
+.$...EEE...........E
+.....EEE.........EEE
+M................EEE
+..EE...$.........$..
+..EE.......EEEE.....
+..EE.......EEEE.....
+...............EEEE.
+.....P.........EEEE.

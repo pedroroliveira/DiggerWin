@@ -1,0 +1,9 @@
+; Ordem das fases. Depois da última a lista recomeça, com dificuldade maior.
+level01.txt
+level02.txt
+level03.txt
+level04.txt
+level05.txt
+level06.txt
+level07.txt
+level08.txt
